@@ -1,0 +1,11 @@
+{
+  "name": "Lain",
+  "license": "GPL-3.0-or-later",
+  "version": "1.0",
+  "author": "deadgirl",
+  "description": "Lain theme for KDE Plasma",
+  "website": "",
+  "source": "",
+  "type": "look-and-feel",
+  "kde-store-category": "119"
+}
